@@ -1,0 +1,385 @@
+/* Shared colors and sizes live here so they are easy to change. */
+:root {
+  --green: #006241;
+  --dark-green: #183a30;
+  --ink: #192d26;
+  --muted: #4e6058;
+  --paper: #faf8f3;
+  --line: #e4e8e2;
+  --page-gutter: clamp(1rem, 4vw, 4rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, Arial, sans-serif;
+  line-height: 1.55;
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.22em;
+}
+
+a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+.page-width {
+  width: calc(100% - 2 * var(--page-gutter));
+  max-width: 82rem;
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1;
+  padding: 0.6rem 1rem;
+  background: white;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* Flexbox keeps the logo, navigation and account links in a row. */
+.site-header {
+  background: white;
+}
+
+.header-nav,
+.primary-links,
+.account-links,
+.banner-content,
+.footer-bottom,
+.footer-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.header-nav {
+  gap: 1rem clamp(1.25rem, 3.2vw, 3.5rem);
+  padding-block: 1.15rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--dark-green);
+  font-size: 1.33rem;
+  font-weight: 750;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+}
+
+/* The small cup is a decorative CSS icon. */
+.brand-icon {
+  position: relative;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 0.7rem;
+  background: var(--green);
+}
+
+.brand-icon::before,
+.brand-icon::after {
+  position: absolute;
+  content: "";
+  border: 2px solid white;
+}
+
+.brand-icon::before {
+  top: 0.78rem;
+  left: 0.58rem;
+  width: 0.9rem;
+  height: 0.75rem;
+  border-radius: 0.1rem 0.1rem 0.35rem 0.35rem;
+}
+
+.brand-icon::after {
+  top: 0.91rem;
+  left: 1.67rem;
+  width: 0.25rem;
+  height: 0.35rem;
+  border-left: 0;
+  border-radius: 0 0.35rem 0.35rem 0;
+}
+
+.primary-links {
+  gap: 0.4rem 1.4rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.primary-links a {
+  display: inline-block;
+  padding-block: 0.45rem;
+  text-decoration: none;
+}
+
+.primary-links a:hover {
+  color: var(--green);
+  text-decoration: underline;
+}
+
+.account-links {
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.56rem 1.1rem;
+  border: 1px solid transparent;
+  border-radius: 100px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button-outline {
+  border-color: currentColor;
+}
+
+.button-outline:hover {
+  background: rgba(0, 0, 0, 0.07);
+}
+
+.button-solid {
+  background: var(--green);
+  color: white;
+}
+
+.button-solid:hover {
+  background: #004e34;
+}
+
+.button-solid:focus-visible {
+  outline-color: var(--dark-green);
+}
+
+.project-banner {
+  background: var(--dark-green);
+  color: white;
+  font-size: 0.875rem;
+}
+
+.banner-content {
+  justify-content: space-between;
+  gap: 0.35rem 1.5rem;
+  padding-block: 0.75rem;
+}
+
+.banner-content a {
+  font-weight: 650;
+}
+
+/* Grid areas place the same two elements on either side of a card. */
+.promotions {
+  display: grid;
+  gap: clamp(1.25rem, 3vw, 2.25rem);
+  padding-block: clamp(1.5rem, 3.6vw, 3rem) clamp(2.25rem, 5vw, 4.5rem);
+}
+
+.promotion {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  grid-template-areas: "image copy";
+  border-radius: 1.25rem;
+  overflow: hidden;
+}
+
+.image-right {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  grid-template-areas: "copy image";
+}
+
+.promotion-copy {
+  grid-area: copy;
+  align-self: center;
+  width: 100%;
+  max-width: 39rem;
+  margin-inline: auto;
+  padding: clamp(1.65rem, 4vw, 4rem);
+}
+
+.promotion h1,
+.promotion h2 {
+  max-width: 16ch;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+.promotion h1 {
+  font-size: clamp(2.65rem, 5.3vw, 5.05rem);
+}
+
+.promotion h2 {
+  font-size: clamp(2rem, 3.6vw, 3.45rem);
+}
+
+.promotion p {
+  max-width: 36ch;
+  margin-block: 1rem 1.35rem;
+  font-size: clamp(1rem, 1.4vw, 1.18rem);
+}
+
+/* The image fills its grid area while preserving its proportions. */
+.promotion-image {
+  grid-area: image;
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.berry-promotion {
+  background: #f5dfdb;
+  color: #611f2d;
+}
+
+.rewards-promotion {
+  background: var(--dark-green);
+  color: white;
+}
+
+.rewards-promotion .button-outline:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.snowcap-promotion {
+  background: #eee5d4;
+}
+
+.customization-promotion {
+  background: #e1ebd9;
+}
+
+.classics-promotion {
+  background: #832d36;
+  color: white;
+}
+
+.bakery-promotion {
+  background: #eee0cf;
+}
+
+#holiday-menu {
+  scroll-margin-top: 1rem;
+}
+
+.site-footer {
+  padding-block: 2.75rem 1.75rem;
+  border-top: 1px solid var(--line);
+  background: white;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.footer-grid h2 {
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.footer-grid a,
+.footer-bottom a {
+  display: inline-block;
+  padding-block: 0.32rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: var(--green);
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.footer-links {
+  gap: 0.25rem 1.25rem;
+}
+
+/* Tablet keeps the split cards while the navigation can use a second row. */
+@media (max-width: 60rem) {
+  .account-links {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Phones use one column per card and keep all navigation links visible. */
+@media (max-width: 42rem) {
+  .header-nav {
+    gap: 0.55rem 1rem;
+    padding-block: 0.9rem;
+  }
+
+  .primary-links {
+    width: 100%;
+  }
+
+  .account-links .button {
+    padding-inline: 0.8rem;
+    font-size: 0.85rem;
+  }
+
+  .promotion,
+  .image-right {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "copy"
+      "image";
+  }
+
+  .promotion-copy {
+    max-width: none;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

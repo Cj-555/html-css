@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An unofficial HTML and CSS study of the Starbucks holiday homepage.">
+  <title>Starbucks Homepage Clone | Educational Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="page-width header-nav" aria-label="Main navigation">
+      <a class="brand" href="#top">
+        <span class="brand-icon" aria-hidden="true"></span>
+        Starbucks
+      </a>
+
+      <ul class="primary-links">
+        <li><a href="https://www.starbucks.com/menu">Menu</a></li>
+        <li><a href="https://www.starbucks.com/rewards">Rewards</a></li>
+        <li><a href="https://www.starbucks.com/gift">Gift Cards</a></li>
+      </ul>
+
+      <!-- These links open the official Starbucks pages. -->
+      <ul class="account-links">
+        <li><a class="button button-outline" href="https://www.starbucks.com/store-locator">Find a Store</a></li>
+        <li><a class="button button-outline" href="https://www.starbucks.com/account/signin?ReturnUrl=%2F">Sign In</a></li>
+        <li><a class="button button-solid" href="https://www.starbucks.com/account/create">Join Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="project-banner">
+    <div class="page-width banner-content">
+      <p>Unofficial educational website clone</p>
+      <a href="#holiday-menu">Explore the holiday menu <span aria-hidden="true">&darr;</span></a>
+    </div>
+  </div>
+
+  <main class="page-width promotions" id="main-content" tabindex="-1">
+    <!-- Each promotion uses the same copy and image structure. -->
+    <section class="promotion image-right berry-promotion" aria-labelledby="berry-title">
+      <div class="promotion-copy">
+        <h1 id="berry-title">Merry Berry Frappuccino</h1>
+        <p>Strawberry and raspberry meet white chocolate in a holiday blend topped with whipped cream and a red bow cookie.</p>
+        <a class="button button-solid" href="https://www.starbucks.com/discover/featured-menu">See the featured drink</a>
+      </div>
+      <img class="promotion-image" src="images/merry-berry.webp" width="1200" height="800" fetchpriority="high"
+        alt="Pink blended drink topped with whipped cream and a red bow cookie beside fresh raspberries.">
+    </section>
+
+    <section class="promotion rewards-promotion" aria-labelledby="rewards-title">
+      <div class="promotion-copy">
+        <h2 id="rewards-title">A holiday game for Rewards members</h2>
+        <p>The Starbucks for Life holiday campaign brings seasonal games and prizes to Starbucks Rewards.</p>
+        <a class="button button-outline" href="https://www.starbucks.com/rewards">Explore Starbucks Rewards</a>
+      </div>
+      <img class="promotion-image" src="images/holiday-rewards.webp" width="1200" height="800" loading="lazy"
+        alt="Green gift box tied with an ivory ribbon and a gold star tag.">
+    </section>
+
+    <section class="promotion image-right snowcap-promotion" id="holiday-menu" aria-labelledby="snowcap-title">
+      <div class="promotion-copy">
+        <h2 id="snowcap-title">Snowcap Marshmallow Collection</h2>
+        <p>Hot chocolate, mocha and matcha get a winter finish with marshmallow cold foam and crisp cookie crumbs.</p>
+        <a class="button button-outline" href="https://www.starbucks.com/discover/featured-menu">Find your Snowcap drink</a>
+      </div>
+      <img class="promotion-image" src="images/snowcap-drinks.webp" width="1200" height="800" loading="lazy"
+        alt="Hot chocolate, iced mocha and iced matcha with marshmallow foam and cookie crumbs.">
+    </section>
+
+    <section class="promotion customization-promotion" aria-labelledby="customization-title">
+      <div class="promotion-copy">
+        <h2 id="customization-title">Make your holiday drink your own</h2>
+        <p>The December homepage featured Free Mod Monday, a Starbucks Rewards promotion centered on drink customizations.</p>
+        <a class="button button-outline" href="https://www.starbucks.com/rewards">See membership details</a>
+      </div>
+      <img class="promotion-image" src="images/apple-refresher.webp" width="1200" height="800" loading="lazy"
+        alt="Iced apple and pomegranate drink with an apple slice on the rim.">
+    </section>
+
+    <section class="promotion image-right classics-promotion" aria-labelledby="classics-title">
+      <div class="promotion-copy">
+        <h2 id="classics-title">Holiday favorites are back</h2>
+        <p>Peppermint Mocha, Caramel Brulée Latte and Sugar Cookie Latte return to the seasonal lineup.</p>
+        <a class="button button-outline" href="https://www.starbucks.com/discover/featured-menu">See the holiday drinks</a>
+      </div>
+      <img class="promotion-image" src="images/holiday-lattes.webp" width="1200" height="800" loading="lazy"
+        alt="Two hot holiday drinks and an iced latte with colorful sprinkles.">
+    </section>
+
+    <section class="promotion bakery-promotion" aria-labelledby="bakery-title">
+      <div class="promotion-copy">
+        <h2 id="bakery-title">From the holiday bakery</h2>
+        <p>Pair your coffee with a Sugar Plum Cheese Danish, a Snowman Cookie or a Cranberry Bliss Bar.</p>
+        <a class="button button-outline" href="https://www.starbucks.com/menu/food/bakery">Browse the bakery menu</a>
+      </div>
+      <img class="promotion-image" src="images/holiday-bakery.webp" width="1200" height="800" loading="lazy"
+        alt="A plum Danish, an iced snowman cookie and a cranberry dessert bar on a green plate.">
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width">
+      <nav class="footer-grid" aria-label="Footer navigation">
+        <section>
+          <h2>About Us</h2>
+          <ul>
+            <li><a href="https://about.starbucks.com/about-us/">Our Company</a></li>
+            <li><a href="https://about.starbucks.com/stories/category/coffee-products/coffee/">Our Coffee</a></li>
+            <li><a href="https://customerservice.starbucks.com/">Customer Service</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Careers</h2>
+          <ul>
+            <li><a href="https://careers.starbucks.com/">U.S. Careers</a></li>
+            <li><a href="https://careers.starbucks.com/benefits/education/">College Achievement Plan</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Social Impact</h2>
+          <ul>
+            <li><a href="https://about.starbucks.com/the-starbucks-foundation/">Starbucks Foundation</a></li>
+            <li><a href="https://about.starbucks.com/sustainability/">Sustainability</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Business Partners</h2>
+          <ul>
+            <li><a href="https://www.starbucks.com/business/suppliers">Suppliers</a></li>
+            <li><a href="https://www.starbuckscardb2b.com/">Corporate Gift Cards</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Ways to Shop</h2>
+          <ul>
+            <li><a href="https://www.starbucks.com/download-app">Starbucks App</a></li>
+            <li><a href="https://www.starbucks.com/gift">Gift Cards</a></li>
+            <li><a href="https://athome.starbucks.com/">Coffee at Home</a></li>
+          </ul>
+        </section>
+      </nav>
+
+      <div class="footer-bottom">
+        <ul class="footer-links">
+          <li><a href="https://www.starbucks.com/terms/privacy-notice">Privacy Notice</a></li>
+          <li><a href="https://www.starbucks.com/terms/starbucks-terms-of-use">Terms of Use</a></li>
+          <li><a href="https://about.starbucks.com/accessibility/">Accessibility</a></li>
+        </ul>
+        <a href="#top">Back to top <span aria-hidden="true">&uarr;</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
